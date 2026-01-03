@@ -1,0 +1,111 @@
+Rectangle 1: x1=20; y1=25; x2=110; y2=120;
+Rectangle 2: x1=35; y1=40; x2=125; y2=135;
+Rectangle 3: x1=50; y1=30; x2=145; y2=125;
+Rectangle 4: x1=25; y1=55; x2=120; y2=150;
+Rectangle 5: x1=45; y1=20; x2=140; y2=115;
+Rectangle 6: x1=30; y1=45; x2=130; y2=140;
+Rectangle 7: x1=55; y1=35; x2=150; y2=130;
+Rectangle 8: x1=40; y1=50; x2=135; y2=145;
+Rectangle 9: x1=60; y1=25; x2=155; y2=120;
+Rectangle 10: x1=25; y1=60; x2=125; y2=155;
+Rectangle 11: x1=45; y1=40; x2=140; y2=135;
+Rectangle 12: x1=35; y1=55; x2=130; y2=150;
+
+Rectangle 13: x1=420; y1=30; x2=520; y2=125;
+Rectangle 14: x1=435; y1=45; x2=530; y2=140;
+Rectangle 15: x1=450; y1=35; x2=545; y2=130;
+Rectangle 16: x1=425; y1=50; x2=525; y2=145;
+Rectangle 17: x1=445; y1=25; x2=540; y2=120;
+Rectangle 18: x1=430; y1=55; x2=530; y2=150;
+Rectangle 19: x1=455; y1=40; x2=550; y2=135;
+Rectangle 20: x1=440; y1=30; x2=535; y2=125;
+Rectangle 21: x1=460; y1=45; x2=555; y2=140;
+Rectangle 22: x1=425; y1=35; x2=520; y2=130;
+
+Rectangle 23: x1=35; y1=220; x2=130; y2=315;
+Rectangle 24: x1=50; y1=235; x2=145; y2=330;
+Rectangle 25: x1=25; y1=245; x2=125; y2=340;
+Rectangle 26: x1=45; y1=230; x2=140; y2=325;
+Rectangle 27: x1=60; y1=225; x2=155; y2=320;
+Rectangle 28: x1=30; y1=250; x2=130; y2=345;
+Rectangle 29: x1=55; y1=240; x2=150; y2=335;
+Rectangle 30: x1=40; y1=235; x2=135; y2=330;
+Rectangle 31: x1=20; y1=255; x2=120; y2=350;
+Rectangle 32: x1=50; y1=220; x2=145; y2=315;
+
+Rectangle 33: x1=440; y1=230; x2=535; y2=325;
+Rectangle 34: x1=425; y1=245; x2=525; y2=340;
+Rectangle 35: x1=455; y1=235; x2=550; y2=330;
+Rectangle 36: x1=430; y1=250; x2=530; y2=345;
+Rectangle 37: x1=450; y1=225; x2=545; y2=320;
+Rectangle 38: x1=435; y1=255; x2=535; y2=350;
+Rectangle 39: x1=460; y1=240; x2=555; y2=335;
+Rectangle 40: x1=445; y1=235; x2=540; y2=330;
+Rectangle 41: x1=420; y1=260; x2=520; y2=355;
+
+Rectangle 42: x1=215; y1=125; x2=310; y2=220;
+Rectangle 43: x1=230; y1=140; x2=325; y2=235;
+Rectangle 44: x1=225; y1=130; x2=320; y2=225;
+Rectangle 45: x1=240; y1=135; x2=335; y2=230;
+Rectangle 46: x1=220; y1=145; x2=315; y2=240;
+Rectangle 47: x1=235; y1=125; x2=330; y2=220;
+Rectangle 48: x1=245; y1=140; x2=340; y2=235;
+Rectangle 49: x1=225; y1=150; x2=320; y2=245;
+Rectangle 50: x1=250; y1=130; x2=345; y2=225;
+
+Rectangle 51: x1=30; y1=420; x2=125; y2=515;
+Rectangle 52: x1=45; y1=435; x2=140; y2=530;
+Rectangle 53: x1=25; y1=445; x2=120; y2=540;
+Rectangle 54: x1=55; y1=425; x2=150; y2=520;
+Rectangle 55: x1=40; y1=450; x2=135; y2=545;
+Rectangle 56: x1=35; y1=430; x2=130; y2=525;
+Rectangle 57: x1=50; y1=440; x2=145; y2=535;
+Rectangle 58: x1=20; y1=455; x2=115; y2=550;
+Rectangle 59: x1=60; y1=435; x2=155; y2=530;
+Rectangle 60: x1=45; y1=420; x2=140; y2=515;
+
+Rectangle 61: x1=435; y1=430; x2=530; y2=525;
+Rectangle 62: x1=450; y1=445; x2=545; y2=540;
+Rectangle 63: x1=425; y1=435; x2=520; y2=530;
+Rectangle 64: x1=460; y1=450; x2=555; y2=545;
+Rectangle 65: x1=440; y1=425; x2=535; y2=520;
+Rectangle 66: x1=455; y1=440; x2=550; y2=535;
+Rectangle 67: x1=430; y1=455; x2=525; y2=550;
+Rectangle 68: x1=445; y1=430; x2=540; y2=525;
+Rectangle 69: x1=420; y1=445; x2=515; y2=540;
+
+Rectangle 70: x1=220; y1=330; x2=315; y2=425;
+Rectangle 71: x1=235; y1=345; x2=330; y2=440;
+Rectangle 72: x1=225; y1=335; x2=320; y2=430;
+Rectangle 73: x1=245; y1=350; x2=340; y2=445;
+Rectangle 74: x1=230; y1=325; x2=325; y2=420;
+Rectangle 75: x1=240; y1=340; x2=335; y2=435;
+Rectangle 76: x1=250; y1=355; x2=345; y2=450;
+Rectangle 77: x1=225; y1=345; x2=320; y2=440;
+
+Rectangle 78: x1=180; y1=480; x2=275; y2=575;
+Rectangle 79: x1=195; y1=495; x2=290; y2=590;
+Rectangle 80: x1=185; y1=485; x2=280; y2=580;
+Rectangle 81: x1=205; y1=500; x2=300; y2=595;
+Rectangle 82: x1=190; y1=475; x2=285; y2=570;
+Rectangle 83: x1=200; y1=490; x2=295; y2=585;
+Rectangle 84: x1=175; y1=505; x2=270; y2=600;
+Rectangle 85: x1=195; y1=480; x2=290; y2=575;
+
+Rectangle 86: x1=380; y1=175; x2=475; y2=270;
+Rectangle 87: x1=395; y1=190; x2=490; y2=285;
+Rectangle 88: x1=385; y1=180; x2=480; y2=275;
+Rectangle 89: x1=405; y1=195; x2=500; y2=290;
+Rectangle 90: x1=390; y1=170; x2=485; y2=265;
+Rectangle 91: x1=400; y1=185; x2=495; y2=280;
+
+Rectangle 92: x1=125; y1=340; x2=220; y2=435;
+Rectangle 93: x1=140; y1=355; x2=235; y2=450;
+Rectangle 94: x1=130; y1=345; x2=225; y2=440;
+Rectangle 95: x1=150; y1=360; x2=245; y2=455;
+Rectangle 96: x1=135; y1=335; x2=230; y2=430;
+
+Rectangle 97: x1=320; y1=480; x2=415; y2=575;
+Rectangle 98: x1=335; y1=495; x2=430; y2=590;
+Rectangle 99: x1=325; y1=485; x2=420; y2=580;
+Rectangle 100: x1=345; y1=500; x2=440; y2=595;
